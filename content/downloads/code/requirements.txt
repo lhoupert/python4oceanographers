@@ -1,5 +1,5 @@
 Jinja2==2.7.1
-Markdown==2.3.1
+Markdown==3.8.1
 MarkupSafe==0.18
 Pygments==1.6
 Unidecode==0.04.14
