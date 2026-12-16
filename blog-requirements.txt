@@ -19,6 +19,6 @@ pytz==2013.7
 pyzmq==14.4.1
 six==1.4.1
 smartypants==1.7.1
-tornado==4.0.2
+tornado==6.6.1
 typogrify==2.0.0
 wsgiref==0.1.2
