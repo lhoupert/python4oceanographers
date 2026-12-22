@@ -8,7 +8,7 @@ backports.ssl-match-hostname==3.4.0.2
 blinker==1.3
 certifi==14.05.14
 commando==0.3.4
-docutils==0.11
+docutils==0.23.1
 feedgenerator==1.7
 fswrap==0.1.2
 ghp-import==0.4.1
